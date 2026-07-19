@@ -1,0 +1,9 @@
+{
+  "magic": "ETL_SECURE_STORE_V1",
+  "purpose": "db_profiles",
+  "rounds": 240000,
+  "salt": "ABQ65Qj0JCYBEoqqvy04kg==",
+  "nonce": "B-vv-IcamJKRX9ZThFvLpg==",
+  "payload": "AeAgd4h0TnxYvW2Ku83vrcfydCSWUEr1mkv6dV9KtMk5Ciznm3x4DoEidv9jvnxK_ASDEB7AVv7w9O5rnO2rQ91qN94bWJyMHoYNnHT87hsHQvIZ2adRJF4QP3Wppb_RaYtfu0dASKDp6zUT_ClAX7M8e4qYFPW70JiCHexgdB2e5Uf8DTodvzFE5VqvM_9gq3IP7oVYQeLYwPz7BuaMoSRAt0pCArPiVl5ADQUwyeawFFbx8I7lENS2BO97GWi1yV3Bh_3AetMWoDSTxt5JgFMU4_b_K-jQEd9Fa2w_Ox5J8k53vOroIGeqIr4TY38gYL4QeVjST5rCOaQYSYMF_ptgjk-SFAimvafbTEGUu2A1qRdkVqjQ_Ux5viLvXxKrNQSpCKiEY6xF1R_yQUpgQt0RfZKRhZVc73Phtx7wgXysMWMkJYDHd-NvgwAxtMkA_tnkTogFtFqxmLxyd-ZQxUQk-8jhT75wuCNIicqUvML5QshpoWZ9inF2k9U0RCiXZLpJ6xueGv7qKym8jFrv6b4dtl0enQpU",
+  "hmac": "-CLIDmn8NXlE_tqamFGmuu64x_UDlkV_PK6ohPo0a1g="
+}

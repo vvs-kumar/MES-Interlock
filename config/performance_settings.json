@@ -1,0 +1,15 @@
+{
+    "version": "2.5",
+    "target_cpu_percent": 40,
+    "ui_live_tick_ms": 1500,
+    "table_refresh_ms": 2000,
+    "analysis_refresh_ms": 1500,
+    "alarm_check_ms": 1000,
+    "max_display_rows": 500,
+    "raw_row_limit": 200,
+    "raw_col_limit": 160,
+    "enable_adaptive_throttle": true,
+    "heavy_render_ms_threshold": 700,
+    "max_ui_live_tick_ms": 3000,
+    "min_ui_live_tick_ms": 1000
+}

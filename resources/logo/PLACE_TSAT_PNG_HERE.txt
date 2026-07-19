@@ -1,0 +1,1 @@
+Place tsat.png logo in this folder. The app will auto-load resources/logo/tsat.png.

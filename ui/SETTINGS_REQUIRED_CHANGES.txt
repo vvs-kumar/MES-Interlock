@@ -1,0 +1,12 @@
+Update existing ui/settings.py to include:
+1. User Management tab using core.user_manager.UserManager:
+   - Add user: username/password/role dropdown view-edit-admin
+   - Delete selected user
+2. Stage Time tab: show Hours and Minutes spin boxes instead of one Limit Minutes cell.
+   - Save as limit_minutes = hours*60 + minutes.
+3. Theme tab: dark/light dropdown, saves to config/alarm_settings.json.
+4. Alarm Sound tab:
+   - Dropdown values from core.alarm_sound.list_windows_sounds()
+   - warning_sound and critical_sound saved in alarm_settings.json.
+
+This patch already includes backend and main UI support for these settings.

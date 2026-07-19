@@ -1,0 +1,13 @@
+{
+    "driver": "ODBC Driver 18 for SQL Server",
+    "server": "localhost\\SQLEXPRESS",
+    "database": "ADAYAR_ETL",
+    "uid": "vvs",
+    "pwd": "***ENCRYPTED***",
+    "encrypt": "yes",
+    "trust_cert": "yes",
+    "poll_seconds": 10,
+    "top_rows": 1000,
+    "lookback_hours": 24,
+    "_secure_store": "Actual DB configuration is stored in db_config.enc. Do not edit this pointer file for password recovery."
+}

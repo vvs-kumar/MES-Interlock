@@ -1,0 +1,7 @@
+{
+    "theme": "light",
+    "warning_sound": "Ring08",
+    "critical_sound": "ringout",
+    "sound_enabled": true,
+    "warning_percent": 90
+}

@@ -1,0 +1,36 @@
+{
+    "warning_percent": 90,
+    "critical_requires_admin": true,
+    "stations": {
+        "REEL_TO_TRAY_STI_TO_EVO_LASER": {
+            "from": "REEL_TO_TRAY_STI",
+            "to": "EVO_LASER",
+            "limit_minutes": 374,
+            "enabled": true
+        },
+        "EVO_LASER_TO_AVI_IQC": {
+            "from": "EVO_LASER",
+            "to": "AVI_IQC",
+            "limit_minutes": 45,
+            "enabled": true
+        },
+        "AVI_IQC_TO_AVI_IPQC": {
+            "from": "AVI_IQC",
+            "to": "AVI_IPQC",
+            "limit_minutes": 60,
+            "enabled": true
+        },
+        "AVI_IPQC_TO_AVI_OQC": {
+            "from": "AVI_IPQC",
+            "to": "DETACH3",
+            "limit_minutes": 509,
+            "enabled": true
+        },
+        "AVI_OQC_TO_DETACH3": {
+            "from": "DETACH3",
+            "to": "AVI_OQC",
+            "limit_minutes": 64,
+            "enabled": true
+        }
+    }
+}

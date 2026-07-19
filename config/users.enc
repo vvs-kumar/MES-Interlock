@@ -1,0 +1,9 @@
+{
+  "magic": "ETL_SECURE_STORE_V1",
+  "purpose": "users",
+  "rounds": 240000,
+  "salt": "849UmJh-NrGm7NfuyZ3sKg==",
+  "nonce": "HiuM7aXzyhxG-dwvNbaloQ==",
+  "payload": "NzFDe_aKSmdBa8SsK7lJWm1YJafnRdCC4cYayPWGuuJIA3fWJJejiCSLI5v8XP4pwftVf-06t8OSFi6GlbMxo1eNhj28FC2hJyqEpPHAxbv1BtxhsaWTmNkSwzFLZGNnhTFQujMSW8iiburvsfk-q0SFerfJx8AVImJKx7RhUqaApnlLD1JEb79wDMQGuJ9bR0YP4bN-62gCbkT3HlKrOm8tzxYgTs9TOjL1uF91oNGOYT3x-2_Cq2w=",
+  "hmac": "AXDGcFzK6Oc23LarJsh0xoSww2KBgCUN8YbEc5IWT30="
+}
